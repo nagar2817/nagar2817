@@ -5,6 +5,37 @@
 
 I'm a founding engineer. I design and build scalable backend platforms, the agent systems that run on them, and the cloud infrastructure underneath, on AWS with Terraform and GitHub Actions.
 
+## How I build agent systems
+
+Three rules shape every agent system I build: the model decides intent and deterministic code owns every payload, an eval harness scores every release, and the database is the source of truth.
+
+### The parts a production agent system needs
+
+An agent is mostly ordinary infrastructure around a model call: an API, an orchestrator, a model gateway, guardrails, typed tools, state, memory, a queue with workers, tracing and evals.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-system-parts-dark.svg">
+  <img src="assets/agent-system-parts-light.svg" width="100%" alt="Architecture of a production agent system. Clients call an agent API, which starts a run in the orchestrator. The orchestrator sends prompts through a model gateway to model providers, passes proposed actions through guardrails to a typed tool layer that makes validated writes to business systems, saves checkpoints to run state, retrieves from memory, and enqueues long-running work for workers. Tracing collects spans and feeds failed cases to the eval harness.">
+</picture>
+
+### One tool call, from request to committed write
+
+The model only proposes an intent and arguments. Guardrails validate them, and the tool writes in one transaction under an idempotency key, so a retry never writes twice.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-tool-call-dark.svg">
+  <img src="assets/agent-tool-call-light.svg" width="100%" alt="Sequence of one tool call. The user asks, the agent API starts a run, and the orchestrator saves a checkpoint. The orchestrator sends the prompt and tool schemas to the model and gets back an intent with arguments. Guardrails validate the arguments. The orchestrator calls the tool with an idempotency key, the tool writes to the database in one transaction, and the result goes back to the model to summarise before the reply is returned.">
+</picture>
+
+### The life of an agent run
+
+Every run is a state machine with explicit endings: risky actions wait for human approval, transient errors back off and retry under the same idempotency key, and exhausted retries end as failed.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/agent-run-dark.svg">
+  <img src="assets/agent-run-light.svg" width="100%" alt="Lifecycle of an agent run. Queued, planning, running tool, verifying, completed. Verifying loops back to planning when more steps are needed. Planning can be cancelled, or wait for approval on a risky action, which ends as rejected if denied. A transient tool error goes to retry backoff, which retries or ends as failed when the limit is reached.">
+</picture>
+
 Most of my work is private, which is why few of my 3,194 contributions in the twelve months to December 2026 show up in public repositories. The projects below are the part I can show.
 
 ## Public backend and data projects
