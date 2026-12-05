@@ -1,9 +1,9 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, software engineer. I build backend systems: APIs, job queues and LLM pipelines, mostly in Python.">
+  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, backend and infrastructure engineer. I build scalable backend software and the cloud infrastructure it runs on.">
 </picture>
 
-I'm a backend engineer. Most of my time goes into Python services: FastAPI and Django REST APIs, Celery workers behind Redis or RabbitMQ, Postgres, and the pipelines that put an LLM to work on real data.
+I design and build scalable backend software and the infrastructure it runs on: APIs and data services, queue-driven workers, serverless functions and LLM pipelines, running on AWS and shipped with Docker, Terraform and CI/CD.
 
 I made 3,194 contributions in the twelve months to December 2026, nearly all of them in private repositories. The public projects below are the part I can show.
 
@@ -30,7 +30,6 @@ I made 3,194 contributions in the twelve months to December 2026, nearly all of 
 
 | When | Role | Work |
 | --- | --- | --- |
-| Jun to Jul 2024 | Contract software engineer, [Verisian](https://www.verisian.com) | Reworked a SAS parser grammar on ANTLR 4 and Java Spring Boot, and extended the engine that turns parsed statements into a variable and dataset graph. |
 | Dec 2023 to Jun 2024 | Software engineer, [Chat360](https://www.chat360.com) | Built analytics, billing and campaign features on Django REST Framework, with Celery, RabbitMQ and Redis for background work. |
 | Jun to Jul 2022 | Engineering analyst intern, Accenture | Implemented one of the team's six metaverse use cases on Nvidia Omniverse. |
 | Class of 2023 | IIT Jodhpur | |
@@ -39,11 +38,12 @@ I made 3,194 contributions in the twelve months to December 2026, nearly all of 
 
 | Area | Tools |
 | --- | --- |
-| Languages | Python, TypeScript, JavaScript, Java |
-| APIs and services | FastAPI, Django REST Framework, Node.js, GraphQL |
-| Queues and data | Celery, Redis, RabbitMQ, Postgres, MongoDB |
+| Backend | Python, FastAPI, Django REST Framework, Node.js, TypeScript, Java, GraphQL |
+| AWS | ECS Fargate, Lambda, SQS, S3, RDS, DynamoDB, ECR, Secrets Manager, CloudWatch, IAM |
+| Infrastructure | Terraform, Docker, GitHub Actions CI/CD |
+| Queues and async work | SQS, Celery, Redis, RabbitMQ |
+| Data | Postgres, MongoDB, DynamoDB, SQLAlchemy, Alembic |
 | LLM work | LangGraph, LangChain, OpenAI and Anthropic APIs, retrieval pipelines |
-| Shipping | Docker, AWS Lambda, Terraform, GitHub Actions |
 | Front end | React, Next.js, Tailwind CSS |
 
 ## Contact

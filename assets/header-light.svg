@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Rohit Nagar, software engineer</title>
-  <desc id="d">I build backend systems: APIs, job queues and LLM pipelines, mostly in Python. Diagram: a FastAPI request goes to a Redis queue, three Celery workers pick it up and write to Postgres.</desc>
+  <desc id="d">I build scalable backend software and the cloud infrastructure it runs on. Diagram: an API on ECS puts work on an SQS queue, Lambda workers pick it up and write to RDS and S3.</desc>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -23,10 +23,10 @@
     @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="#ffffff" stroke="#d0d7de"/>
-  <text class="mono eyebrow" x="56" y="84">SOFTWARE ENGINEER / IIT JODHPUR '23</text>
+  <text class="mono eyebrow" x="56" y="84">BACKEND AND INFRASTRUCTURE ENGINEER</text>
   <text class="sans name" x="53" y="162">Rohit Nagar</text>
-  <text class="sans lead" x="56" y="214">I build backend systems: APIs, job queues</text>
-  <text class="sans lead" x="56" y="246">and LLM pipelines, mostly in Python.</text>
+  <text class="sans lead" x="56" y="214">I build scalable backend software and</text>
+  <text class="sans lead" x="56" y="246">the cloud infrastructure it runs on.</text>
   <text class="mono caption" x="56" y="306">github.com/nagar2817</text>
   <path class="wire" d="M712 170 H752"/>
   <path class="wire" d="M848 170 C868 170 868 90 888 90"/>
@@ -43,19 +43,19 @@
   <path class="pulse" pathLength="100" style="animation-delay:1.6s" d="M992 170 H1036"/>
   <path class="pulse" pathLength="100" style="animation-delay:1.8s" d="M992 250 C1014 250 1014 170 1036 170"/>
   <rect class="node" x="620" y="148" width="92" height="44" rx="8"/>
-  <text class="mono label" x="666" y="175" text-anchor="middle">FastAPI</text>
+  <text class="mono label" x="666" y="175" text-anchor="middle">API</text>
   <rect class="node" x="752" y="148" width="96" height="44" rx="8"/>
-  <text class="mono label" x="800" y="175" text-anchor="middle">Redis</text>
+  <text class="mono label" x="800" y="175" text-anchor="middle">Queue</text>
   <rect class="node" x="888" y="68" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="95" text-anchor="middle">Celery</text>
+  <text class="mono label" x="940" y="95" text-anchor="middle">Worker</text>
   <rect class="node" x="888" y="148" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="175" text-anchor="middle">Celery</text>
+  <text class="mono label" x="940" y="175" text-anchor="middle">Worker</text>
   <rect class="node" x="888" y="228" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="255" text-anchor="middle">Celery</text>
+  <text class="mono label" x="940" y="255" text-anchor="middle">Worker</text>
   <rect class="node" x="1036" y="148" width="108" height="44" rx="8"/>
-  <text class="mono label" x="1090" y="175" text-anchor="middle">Postgres</text>
-  <text class="mono caption" x="666" y="306" text-anchor="middle">request</text>
-  <text class="mono caption" x="800" y="306" text-anchor="middle">queue</text>
-  <text class="mono caption" x="940" y="306" text-anchor="middle">workers</text>
-  <text class="mono caption" x="1090" y="306" text-anchor="middle">store</text>
+  <text class="mono label" x="1090" y="175" text-anchor="middle">Data</text>
+  <text class="mono caption" x="666" y="306" text-anchor="middle">ECS</text>
+  <text class="mono caption" x="800" y="306" text-anchor="middle">SQS</text>
+  <text class="mono caption" x="940" y="306" text-anchor="middle">Lambda</text>
+  <text class="mono caption" x="1090" y="306" text-anchor="middle">RDS / S3</text>
 </svg>
