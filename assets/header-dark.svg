@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
   <title id="t">Rohit Nagar, founding engineer</title>
-  <desc id="d">I build scalable backend platforms, LLM agents and the cloud infrastructure they run on. Diagram: an API puts work on a queue, workers pick it up and write to the data store.</desc>
+  <desc id="d">I build scalable backend platforms, LLM agents and the cloud infrastructure they run on. Focus areas: backend: Python, Django, FastAPI, PostgreSQL; agents: LangGraph, guardrails, eval harnesses; infra: AWS, Terraform, Docker, CI/CD.</desc>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -8,54 +8,24 @@
     .lead { font-size: 23px; fill: #e6edf3; }
     .eyebrow { font-size: 15px; letter-spacing: 1.2px; fill: #f0883e; }
     .caption { font-size: 13px; fill: #8b949e; }
-    .label { font-size: 14px; fill: #e6edf3; }
-    .node { fill: #161b22; stroke: #30363d; }
-    .wire { fill: none; stroke: #30363d; stroke-width: 1.5; }
-    .pulse { fill: none; stroke: #f0883e; stroke-width: 2.5; stroke-linecap: round;
-             stroke-dasharray: 14 86; stroke-dashoffset: 100; opacity: 0;
-             animation: run 3.2s linear infinite; }
-    @keyframes run {
-      0% { stroke-dashoffset: 100; opacity: 0; }
-      5% { opacity: 1; }
-      30% { stroke-dashoffset: 0; opacity: 1; }
-      36%, 100% { stroke-dashoffset: -14; opacity: 0; }
-    }
-    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
+    .area { font-size: 13px; letter-spacing: 1.2px; fill: #f0883e; }
+    .tools { font-size: 18px; fill: #e6edf3; }
+    .rule { stroke: #30363d; stroke-width: 1; }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <text class="mono eyebrow" x="56" y="84">FOUNDING ENGINEER / BACKEND, AGENTS, INFRA</text>
+  <text class="mono eyebrow" x="56" y="84">FOUNDING ENGINEER</text>
   <text class="sans name" x="53" y="162">Rohit Nagar</text>
   <text class="sans lead" x="56" y="214">I build scalable backend platforms, LLM agents</text>
   <text class="sans lead" x="56" y="246">and the cloud infrastructure they run on.</text>
   <text class="mono caption" x="56" y="306">github.com/nagar2817</text>
-  <path class="wire" d="M712 170 H752"/>
-  <path class="wire" d="M848 170 C868 170 868 90 888 90"/>
-  <path class="wire" d="M848 170 H888"/>
-  <path class="wire" d="M848 170 C868 170 868 250 888 250"/>
-  <path class="wire" d="M992 90 C1014 90 1014 170 1036 170"/>
-  <path class="wire" d="M992 170 H1036"/>
-  <path class="wire" d="M992 250 C1014 250 1014 170 1036 170"/>
-  <path class="pulse" pathLength="100" style="animation-delay:0.0s" d="M712 170 H752"/>
-  <path class="pulse" pathLength="100" style="animation-delay:0.5s" d="M848 170 C868 170 868 90 888 90"/>
-  <path class="pulse" pathLength="100" style="animation-delay:0.7s" d="M848 170 H888"/>
-  <path class="pulse" pathLength="100" style="animation-delay:0.9s" d="M848 170 C868 170 868 250 888 250"/>
-  <path class="pulse" pathLength="100" style="animation-delay:1.4s" d="M992 90 C1014 90 1014 170 1036 170"/>
-  <path class="pulse" pathLength="100" style="animation-delay:1.6s" d="M992 170 H1036"/>
-  <path class="pulse" pathLength="100" style="animation-delay:1.8s" d="M992 250 C1014 250 1014 170 1036 170"/>
-  <rect class="node" x="620" y="148" width="92" height="44" rx="8"/>
-  <text class="mono label" x="666" y="175" text-anchor="middle">API</text>
-  <rect class="node" x="752" y="148" width="96" height="44" rx="8"/>
-  <text class="mono label" x="800" y="175" text-anchor="middle">Queue</text>
-  <rect class="node" x="888" y="68" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="95" text-anchor="middle">Worker</text>
-  <rect class="node" x="888" y="148" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="175" text-anchor="middle">Worker</text>
-  <rect class="node" x="888" y="228" width="104" height="44" rx="8"/>
-  <text class="mono label" x="940" y="255" text-anchor="middle">Worker</text>
-  <rect class="node" x="1036" y="148" width="108" height="44" rx="8"/>
-  <text class="mono label" x="1090" y="175" text-anchor="middle">Data</text>
-  <text class="mono caption" x="666" y="306" text-anchor="middle">request</text>
-  <text class="mono caption" x="800" y="306" text-anchor="middle">enqueue</text>
-  <text class="mono caption" x="940" y="306" text-anchor="middle">process</text>
-  <text class="mono caption" x="1090" y="306" text-anchor="middle">store</text>
+  <line class="rule" x1="664" y1="84" x2="1144" y2="84"/>
+  <text class="mono area" x="664" y="122">BACKEND</text>
+  <text class="sans tools" x="776" y="123">Python, Django, FastAPI, PostgreSQL</text>
+  <line class="rule" x1="664" y1="148" x2="1144" y2="148"/>
+  <text class="mono area" x="664" y="186">AGENTS</text>
+  <text class="sans tools" x="776" y="187">LangGraph, guardrails, eval harnesses</text>
+  <line class="rule" x1="664" y1="212" x2="1144" y2="212"/>
+  <text class="mono area" x="664" y="250">INFRA</text>
+  <text class="sans tools" x="776" y="251">AWS, Terraform, Docker, CI/CD</text>
+  <line class="rule" x1="664" y1="276" x2="1144" y2="276"/>
 </svg>
