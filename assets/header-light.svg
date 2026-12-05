@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-  <title id="t">Rohit Nagar, software engineer</title>
-  <desc id="d">I build scalable backend software and the cloud infrastructure it runs on. Diagram: an API on ECS puts work on an SQS queue, Lambda workers pick it up and write to RDS and S3.</desc>
+  <title id="t">Rohit Nagar, founding engineer at CarbonLeap</title>
+  <desc id="d">I build scalable backend platforms, LLM agents and the cloud infrastructure they run on. Diagram: an API on ECS puts work on an SQS queue, Lambda workers pick it up and write to RDS and S3.</desc>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -23,10 +23,10 @@
     @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="#ffffff" stroke="#d0d7de"/>
-  <text class="mono eyebrow" x="56" y="84">BACKEND AND INFRASTRUCTURE ENGINEER</text>
+  <text class="mono eyebrow" x="56" y="84">FOUNDING ENGINEER, CARBONLEAP</text>
   <text class="sans name" x="53" y="162">Rohit Nagar</text>
-  <text class="sans lead" x="56" y="214">I build scalable backend software and</text>
-  <text class="sans lead" x="56" y="246">the cloud infrastructure it runs on.</text>
+  <text class="sans lead" x="56" y="214">I build scalable backend platforms, LLM agents</text>
+  <text class="sans lead" x="56" y="246">and the cloud infrastructure they run on.</text>
   <text class="mono caption" x="56" y="306">github.com/nagar2817</text>
   <path class="wire" d="M712 170 H752"/>
   <path class="wire" d="M848 170 C868 170 868 90 888 90"/>

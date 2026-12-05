@@ -1,13 +1,23 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, backend and infrastructure engineer. I build scalable backend software and the cloud infrastructure it runs on.">
+  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, founding engineer at CarbonLeap. I build scalable backend platforms, LLM agents and the cloud infrastructure they run on.">
 </picture>
 
-I design and build scalable backend software and the infrastructure it runs on: APIs and data services, queue-driven workers, serverless functions and LLM pipelines, running on AWS and shipped with Docker, Terraform and CI/CD.
+I'm the founding engineer at CarbonLeap, where I designed and built the entire backend platform behind satellite-based crop monitoring for about 250 farms and 5,000 fields. It runs on AWS and ships through Terraform and GitHub Actions.
 
-I made 3,194 contributions in the twelve months to December 2026, nearly all of them in private repositories. The public projects below are the part I can show.
+## What I built at CarbonLeap
 
-## Backend and data projects
+| Area | What it does |
+| --- | --- |
+| Agentic AI platform | LLM agents on LangGraph that do real, mutating work in production: reading invoices into inventory, generating data-collection forms from spreadsheets, extracting field boundaries from geospatial files, and diagnosing crop health from satellite trends. The model decides intent and deterministic code owns every payload. An eval harness gates every release. |
+| Satellite ingestion | Dual-source ingestion from Sentinel-2 and PlanetScope that produces about 30,000 analysis-ready rasters a day. Its failure recovery got through a real production incident with zero manual re-runs. |
+| Multi-tenant platform | Schema-per-tenant PostgreSQL across Django and async FastAPI services. |
+
+What I care about: evals before ships, idempotency everywhere, and systems where the database, not hope, is the source of truth.
+
+That work is private, which is why most of my 3,194 contributions in the twelve months to December 2026 don't show up in public repositories. The projects below are the part I can show.
+
+## Public backend and data projects
 
 | Project | What it does | Built with |
 | --- | --- | --- |
@@ -30,22 +40,24 @@ I made 3,194 contributions in the twelve months to December 2026, nearly all of 
 
 | When | Role | Work |
 | --- | --- | --- |
+| Now | Founding engineer, CarbonLeap | Designed and built the backend platform, the agentic AI platform and the satellite ingestion pipeline described above. |
 | Dec 2023 to Jun 2024 | Software engineer, [Chat360](https://www.chat360.com) | Built analytics, billing and campaign features on Django REST Framework, with Celery, RabbitMQ and Redis for background work. |
 | Jun to Jul 2022 | Engineering analyst intern, Accenture | Implemented one of the team's six metaverse use cases on Nvidia Omniverse. |
-| Class of 2023 | IIT Jodhpur | |
+| Class of 2023 | B.Tech, IIT Jodhpur | |
 
 ## Stack
 
 | Area | Tools |
 | --- | --- |
-| Backend | Python, FastAPI, Django REST Framework, Node.js, TypeScript, Java, GraphQL |
+| Backend | Python, Django, async FastAPI, Django REST Framework, Node.js, TypeScript, Java, GraphQL |
 | AWS | ECS Fargate, Lambda, SQS, S3, RDS, DynamoDB, ECR, Secrets Manager, CloudWatch, IAM |
 | Infrastructure | Terraform, Docker, GitHub Actions CI/CD |
 | Queues and async work | SQS, Celery, Redis, RabbitMQ |
-| Data | Postgres, MongoDB, DynamoDB, SQLAlchemy, Alembic |
-| LLM work | LangGraph, LangChain, OpenAI and Anthropic APIs, retrieval pipelines |
+| Data | PostgreSQL with schema-per-tenant multi-tenancy, MongoDB, DynamoDB, SQLAlchemy, Alembic |
+| Geospatial | Sentinel-2, PlanetScope, Google Earth Engine, raster pipelines |
+| LLM work | LangGraph agents, eval harnesses, LangChain, OpenAI and Anthropic APIs, retrieval pipelines |
 | Front end | React, Next.js, Tailwind CSS |
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rohit-nagar-8649aa1a2/)
+Open to conversations about AI and backend engineering: [rohitkptn@gmail.com](mailto:rohitkptn@gmail.com) or [LinkedIn](https://www.linkedin.com/in/rohit-nagar-8649aa1a2/).
