@@ -3,7 +3,7 @@
   <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, founding engineer. I build scalable backend platforms, LLM agents and the cloud infrastructure they run on.">
 </picture>
 
-I'm a founding engineer. I design and build scalable backend platforms, the agent systems that run on them, and the cloud infrastructure underneath, on AWS with Terraform and GitHub Actions.
+I'm a founding engineer at Carbonleap. I design and build scalable backend platforms, the agent systems that run on them, and the cloud infrastructure underneath, on AWS with Terraform and GitHub Actions.
 
 ## How I build agent systems
 
