@@ -40,7 +40,7 @@ That work is private, which is why most of my 3,194 contributions in the twelve 
 
 | When | Role | Work |
 | --- | --- | --- |
-| Now | Founding engineer, CarbonLeap | Designed and built the backend platform, the agentic AI platform and the satellite ingestion pipeline described above. |
+| Jun 2024 to now | Founding engineer, CarbonLeap | Designed and built the backend platform, the agentic AI platform and the satellite ingestion pipeline described above. |
 | Dec 2023 to Jun 2024 | Software engineer, [Chat360](https://www.chat360.com) | Built analytics, billing and campaign features on Django REST Framework, with Celery, RabbitMQ and Redis for background work. |
 | Jun to Jul 2022 | Engineering analyst intern, Accenture | Implemented one of the team's six metaverse use cases on Nvidia Omniverse. |
 | Class of 2023 | B.Tech, IIT Jodhpur | |
