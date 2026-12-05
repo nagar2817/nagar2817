@@ -7,6 +7,11 @@ I'm the founding engineer at CarbonLeap, where I designed and built the entire b
 
 ## What I built at CarbonLeap
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/platform-dark.svg">
+  <img src="assets/platform-light.svg" width="100%" alt="CarbonLeap platform overview. Farm teams reach Django and async FastAPI services on ECS Fargate. The services read and write a schema-per-tenant PostgreSQL database, hand tasks to LangGraph agents, and enqueue jobs on SQS. Agents call LLM APIs to decide intent, and deterministic tools make the validated writes. SQS triggers Lambda workers that pull Sentinel-2 and PlanetScope imagery, store about 30,000 rasters a day in S3 and record job status. GitHub Actions and Terraform deploy only when evals pass.">
+</picture>
+
 | Area | What it does |
 | --- | --- |
 | Agentic AI platform | LLM agents on LangGraph that do real, mutating work in production: reading invoices into inventory, generating data-collection forms from spreadsheets, extracting field boundaries from geospatial files, and diagnosing crop health from satellite trends. The model decides intent and deterministic code owns every payload. An eval harness gates every release. |
