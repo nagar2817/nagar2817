@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
-  <title id="t">Rohit Nagar, founding engineer at CarbonLeap</title>
-  <desc id="d">I build scalable backend platforms, LLM agents and the cloud infrastructure they run on. Diagram: an API on ECS puts work on an SQS queue, Lambda workers pick it up and write to RDS and S3.</desc>
+  <title id="t">Rohit Nagar, founding engineer</title>
+  <desc id="d">I build scalable backend platforms, LLM agents and the cloud infrastructure they run on. Diagram: an API puts work on a queue, workers pick it up and write to the data store.</desc>
   <style>
     .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
@@ -23,7 +23,7 @@
     @media (prefers-reduced-motion: reduce) { .pulse { animation: none; } }
   </style>
   <rect x="0.5" y="0.5" width="1199" height="339" rx="14" fill="#0d1117" stroke="#30363d"/>
-  <text class="mono eyebrow" x="56" y="84">FOUNDING ENGINEER, CARBONLEAP</text>
+  <text class="mono eyebrow" x="56" y="84">FOUNDING ENGINEER / BACKEND, AGENTS, INFRA</text>
   <text class="sans name" x="53" y="162">Rohit Nagar</text>
   <text class="sans lead" x="56" y="214">I build scalable backend platforms, LLM agents</text>
   <text class="sans lead" x="56" y="246">and the cloud infrastructure they run on.</text>
@@ -54,8 +54,8 @@
   <text class="mono label" x="940" y="255" text-anchor="middle">Worker</text>
   <rect class="node" x="1036" y="148" width="108" height="44" rx="8"/>
   <text class="mono label" x="1090" y="175" text-anchor="middle">Data</text>
-  <text class="mono caption" x="666" y="306" text-anchor="middle">ECS</text>
-  <text class="mono caption" x="800" y="306" text-anchor="middle">SQS</text>
-  <text class="mono caption" x="940" y="306" text-anchor="middle">Lambda</text>
-  <text class="mono caption" x="1090" y="306" text-anchor="middle">RDS / S3</text>
+  <text class="mono caption" x="666" y="306" text-anchor="middle">request</text>
+  <text class="mono caption" x="800" y="306" text-anchor="middle">enqueue</text>
+  <text class="mono caption" x="940" y="306" text-anchor="middle">process</text>
+  <text class="mono caption" x="1090" y="306" text-anchor="middle">store</text>
 </svg>

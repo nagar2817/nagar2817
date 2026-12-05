@@ -1,26 +1,11 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, founding engineer at CarbonLeap. I build scalable backend platforms, LLM agents and the cloud infrastructure they run on.">
+  <img src="assets/header-light.svg" width="100%" alt="Rohit Nagar, founding engineer. I build scalable backend platforms, LLM agents and the cloud infrastructure they run on.">
 </picture>
 
-I'm the founding engineer at CarbonLeap, where I designed and built the entire backend platform behind satellite-based crop monitoring for about 250 farms and 5,000 fields. It runs on AWS and ships through Terraform and GitHub Actions.
+I'm a founding engineer. I design and build scalable backend platforms, the agent systems that run on them, and the cloud infrastructure underneath, on AWS with Terraform and GitHub Actions.
 
-## What I built at CarbonLeap
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/platform-dark.svg">
-  <img src="assets/platform-light.svg" width="100%" alt="CarbonLeap platform overview. Farm teams reach Django and async FastAPI services on ECS Fargate. The services read and write a schema-per-tenant PostgreSQL database, hand tasks to LangGraph agents, and enqueue jobs on SQS. Agents call LLM APIs to decide intent, and deterministic tools make the validated writes. SQS triggers Lambda workers that pull Sentinel-2 and PlanetScope imagery, store about 30,000 rasters a day in S3 and record job status. GitHub Actions and Terraform deploy only when evals pass.">
-</picture>
-
-| Area | What it does |
-| --- | --- |
-| Agentic AI platform | LLM agents on LangGraph that do real, mutating work in production: reading invoices into inventory, generating data-collection forms from spreadsheets, extracting field boundaries from geospatial files, and diagnosing crop health from satellite trends. The model decides intent and deterministic code owns every payload. An eval harness gates every release. |
-| Satellite ingestion | Dual-source ingestion from Sentinel-2 and PlanetScope that produces about 30,000 analysis-ready rasters a day. Its failure recovery got through a real production incident with zero manual re-runs. |
-| Multi-tenant platform | Schema-per-tenant PostgreSQL across Django and async FastAPI services. |
-
-What I care about: evals before ships, idempotency everywhere, and systems where the database, not hope, is the source of truth.
-
-That work is private, which is why most of my 3,194 contributions in the twelve months to December 2026 don't show up in public repositories. The projects below are the part I can show.
+Most of my work is private, which is why few of my 3,194 contributions in the twelve months to December 2026 show up in public repositories. The projects below are the part I can show.
 
 ## Public backend and data projects
 
@@ -45,7 +30,7 @@ That work is private, which is why most of my 3,194 contributions in the twelve 
 
 | When | Role | Work |
 | --- | --- | --- |
-| Jun 2024 to now | Founding engineer, CarbonLeap | Designed and built the backend platform, the agentic AI platform and the satellite ingestion pipeline described above. |
+| Jun 2024 to now | Founding engineer, CarbonLeap | Designed and built the backend platform and its agentic AI systems. |
 | Dec 2023 to Jun 2024 | Software engineer, [Chat360](https://www.chat360.com) | Built analytics, billing and campaign features on Django REST Framework, with Celery, RabbitMQ and Redis for background work. |
 | Jun to Jul 2022 | Engineering analyst intern, Accenture | Implemented one of the team's six metaverse use cases on Nvidia Omniverse. |
 | Class of 2023 | B.Tech, IIT Jodhpur | |
